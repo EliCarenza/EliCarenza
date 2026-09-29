@@ -49,15 +49,8 @@ Full-stack developer with 7+ years of experience delivering web solutions across
 - **WeLocalize** - Data Analyst: Search algorithm analysis and quality improvement
 - **The Phoenix Firestorm Project** - Technical Support Specialist: Providing live support to 400,000+ yearly users
 
-## Notable Projects
-
-**Galaxy's Creatures** - Full-stack interactive web application with 3D rendering
-- Built with Vue 3, Quasar Framework, MariaDB, Cloudflare R2, daisyUI, and Three.js
-- Complete architecture from UI development to API backend design to Luau
-
 ## Connect
 
-- **Portfolio:** [elicarenza.com](https://elicarenza.com)
 - **LinkedIn:** [Eli Carenza](https://www.linkedin.com/in/eli-carenza/)
 
 ---
